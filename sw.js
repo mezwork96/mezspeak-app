@@ -4,12 +4,12 @@
 // ATTENZIONE: lo stesso indirizzo può ospitare altre app. Qui si toccano solo le richieste
 // dentro la cartella di MezSpeak e solo le cache con il suo prefisso.
 
-const VERSIONE = "e57a8dd9255d"
+const VERSIONE = "970921d42505"
 /** @type {{ percorso: string, impronta: string }[]} */
 const FILE = [
   {
-    "percorso": "assets/index-CDix_iYL.js",
-    "impronta": "sha256-WLPrKBBrBNMWaKJ0Xl39O2nppATBT5tS+2ToTq203rA="
+    "percorso": "assets/index-BG2X2kB4.js",
+    "impronta": "sha256-JxXWN/bNLMLrdLS1I5Ps94dNYJx1LFSMR7+z1bveJpA="
   },
   {
     "percorso": "assets/index-JLnI87gh.css",
@@ -37,7 +37,7 @@ const FILE = [
   },
   {
     "percorso": "index.html",
-    "impronta": "sha256-g1WlZZbU6M6IU4TQSsR2ReSMVD9+XPm4Y70rDMMv3rY="
+    "impronta": "sha256-QXajJBZvHxbntY4Dj2No6GwwU7cdkmfU0sA4gfrC/LY="
   },
   {
     "percorso": "manifest.webmanifest",
