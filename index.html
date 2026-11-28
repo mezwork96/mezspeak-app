@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="it" data-lingua="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <!-- chi ha il link la usa, ma non deve comparire nei motori di ricerca -->
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#f6f1e7" />
+    <title>MezSpeak</title>
+    <script>
+      // Se un file dell'app non si carica (per esempio con una pagina vecchia rimasta in
+      // memoria), si richiede la pagina nuova una volta; se non basta, si spiega cosa fare.
+      addEventListener(
+        'error',
+        function (evento) {
+          var cosa = evento.target || {}
+          var indirizzo =
+            cosa.tagName === 'SCRIPT' ? cosa.src : cosa.rel === 'stylesheet' ? cosa.href : ''
+          // solo i file dell'app: i caratteri di Google possono mancare senza problemi
+          if (!indirizzo || indirizzo.indexOf(location.origin + '/') !== 0) return
+
+          function riprova() {
+            function ricarica() {
+              location.reload()
+            }
+            fetch(location.href, { cache: 'reload' }).then(ricarica, ricarica)
+          }
+          function avvisa() {
+            if (document.getElementById('non-caricata')) return
+            var avviso = document.createElement('div')
+            avviso.id = 'non-caricata'
+            avviso.setAttribute('role', 'alert')
+            avviso.style.cssText =
+              'padding:calc(24px + env(safe-area-inset-top)) 18px;font:17px/1.5 system-ui,sans-serif;text-align:center'
+            avviso.textContent =
+              'MezSpeak non si è caricata. Controlla la connessione. I tuoi progressi non sono stati toccati.'
+            var pulsante = document.createElement('button')
+            pulsante.textContent = 'Riprova'
+            pulsante.style.cssText =
+              'display:block;width:100%;min-height:52px;margin-top:16px;font:700 17px system-ui,sans-serif'
+            pulsante.onclick = riprova
+            avviso.appendChild(pulsante)
+            document.body.prepend(avviso)
+          }
+
+          try {
+            var prima = Number(sessionStorage.getItem('mezspeak-riprova'))
+            if (Date.now() - prima > 60000) {
+              sessionStorage.setItem('mezspeak-riprova', String(Date.now()))
+              riprova()
+              return
+            }
+          } catch (e) {
+            // senza questa memoria non si riprova da soli, per non girare a vuoto
+          }
+          if (document.body) avvisa()
+          else addEventListener('DOMContentLoaded', avvisa)
+        },
+        true,
+      )
+    </script>
+    <link rel="icon" type="image/png" href="./icone/favicon-64.png" />
+    <link rel="apple-touch-icon" href="./icone/apple-touch-icon.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <meta name="apple-mobile-web-app-title" content="MezSpeak" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- i caratteri non devono mai far aspettare l'apertura (per esempio senza internet):
+         «print» li carica in disparte, poi valgono per tutta la pagina -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+      media="print"
+      onload="this.media = 'all'"
+    />
+    <script type="module" crossorigin src="./assets/index-CDix_iYL.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-JLnI87gh.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
