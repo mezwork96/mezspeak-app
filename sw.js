@@ -4,7 +4,7 @@
 // ATTENZIONE: lo stesso indirizzo può ospitare altre app. Qui si toccano solo le richieste
 // dentro la cartella di MezSpeak e solo le cache con il suo prefisso.
 
-const VERSIONE = "91ed2b5bb601"
+const VERSIONE = "1df8463929a1"
 /** @type {{ percorso: string, impronta: string }[]} */
 const FILE = [
   {
@@ -12,8 +12,8 @@ const FILE = [
     "impronta": "sha256-KL+8F9ZMeRYPrB+a6Ua8OPk2ki49I9LnijpoRuvkoJg="
   },
   {
-    "percorso": "assets/index-ChHhyHfC.js",
-    "impronta": "sha256-/OAN27aUFQo9SlyWciKsHqQKtAYbDY+Bu35eTrnzlB0="
+    "percorso": "assets/index-nMQna-GQ.js",
+    "impronta": "sha256-yZsdVucrFr8gwrbBwEFlkgWCVtDHhqX1omB/T4meT8k="
   },
   {
     "percorso": "icone/LICENZA-bandiere-flag-icons.txt",
@@ -37,7 +37,7 @@ const FILE = [
   },
   {
     "percorso": "index.html",
-    "impronta": "sha256-k09tGpSe88INJWLlQF59IuDJcVVfbS9n1SejfpfichA="
+    "impronta": "sha256-NCwqFoSOr6qaeXEWJvoRaDGQ+eaFZDNN9RcaRXMIAqU="
   },
   {
     "percorso": "manifest.webmanifest",
