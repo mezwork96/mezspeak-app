@@ -4,16 +4,16 @@
 // ATTENZIONE: lo stesso indirizzo può ospitare altre app. Qui si toccano solo le richieste
 // dentro la cartella di MezSpeak e solo le cache con il suo prefisso.
 
-const VERSIONE = "5172ddd7a772"
+const VERSIONE = "6d38dc2a47c9"
 /** @type {{ percorso: string, impronta: string }[]} */
 const FILE = [
   {
-    "percorso": "assets/index-D6a3REvX.js",
-    "impronta": "sha256-fRhiElivEboZ1rzZSKdPfDMgJLsTEXRfvlDDraVqC9k="
+    "percorso": "assets/index-5PT--bev.js",
+    "impronta": "sha256-Lfg67fgGg1ncHUuOsPHdQZqoFMoT0lH5X6Xwm6OayHc="
   },
   {
-    "percorso": "assets/index-DCSsqTZD.css",
-    "impronta": "sha256-g3TI56PToRhKnTd5U0Nz67auWeRUGNNwRVbeTtswgDA="
+    "percorso": "assets/index-BirQ9lAO.css",
+    "impronta": "sha256-K0WJRKfiOql4a5czL9tjAABl6VJSstQguMRTbrdettY="
   },
   {
     "percorso": "icone/LICENZA-bandiere-flag-icons.txt",
@@ -37,7 +37,7 @@ const FILE = [
   },
   {
     "percorso": "index.html",
-    "impronta": "sha256-GlpSX+1N8tINZjntUGekgiFzM6YGPb4RlghThXlOXsE="
+    "impronta": "sha256-TYr76S7Pa9Hmbquvn6TGQ0uwVjh8DNClQ4ZOXmmutoM="
   },
   {
     "percorso": "manifest.webmanifest",
