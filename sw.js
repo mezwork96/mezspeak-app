@@ -4,16 +4,76 @@
 // ATTENZIONE: lo stesso indirizzo può ospitare altre app. Qui si toccano solo le richieste
 // dentro la cartella di MezSpeak e solo le cache con il suo prefisso.
 
-const VERSIONE = "81084ed6a201"
+const VERSIONE = "035fb53ec055"
 /** @type {{ percorso: string, impronta: string }[]} */
 const FILE = [
   {
-    "percorso": "assets/index-BdUvFBP4.js",
-    "impronta": "sha256-SB/soYilwYpWQI4Yjj8XFArzUUXByXIbdSs8olXT73s="
+    "percorso": "assets/AvvisoVoce-DbgpLnfQ.js",
+    "impronta": "sha256-xs0+uGleI+4Rrl7i7UXYgsmnSi6ZugNLTeJ009RFbwg="
   },
   {
-    "percorso": "assets/index-CJy7NWKH.css",
-    "impronta": "sha256-crp6xd7QoS+5pTjHXTmeFIPJ1JOYZYiUFvO5PQALcfU="
+    "percorso": "assets/Etichetta-DzZJ6nNo.js",
+    "impronta": "sha256-2YMDxvYvUi3dIDhCh2fUDXzlUmgCFwPXdNWzRmtn1a4="
+  },
+  {
+    "percorso": "assets/Selettore-DFEpyBhE.js",
+    "impronta": "sha256-LnZbg83xYzLbOhmB2kQWpEH9FyAJdPEjg/7W/zxvORY="
+  },
+  {
+    "percorso": "assets/categorie-XLI_SRGR.js",
+    "impronta": "sha256-ReB8JPxaruRMUub9/pH2d5Wf8B+sxlZIThl+70d1sAU="
+  },
+  {
+    "percorso": "assets/coniuga-italiano-nm0i7Twv.js",
+    "impronta": "sha256-V7q8pmssRNgGoaR7CR1qv7is06kV9tzMLq3ZjqMSBT0="
+  },
+  {
+    "percorso": "assets/elenco-verbi-tedeschi-BX5PpCbZ.js",
+    "impronta": "sha256-MQbIR6DI6pfidxK/+uQS0JDNCf4PxJd2CdTlQHPZpqU="
+  },
+  {
+    "percorso": "assets/index-DEyX3FPz.css",
+    "impronta": "sha256-GGicTmiGfH4/ENHC2W11mYi73z86y4XNps65mfxug5E="
+  },
+  {
+    "percorso": "assets/index-DRyTvgEM.js",
+    "impronta": "sha256-Al7fCwcwK4bQ3t9DDqvQCBuYdyFoBSMn6DHO7vCJeaI="
+  },
+  {
+    "percorso": "assets/inglesi-altri-DHRGhvBk.js",
+    "impronta": "sha256-YIRaDcubkXDl8aRob64Fc8qF2MDp1Gl7kCwNaQWOHoA="
+  },
+  {
+    "percorso": "assets/oggi-BkT1a87k.js",
+    "impronta": "sha256-u+mxuuiXz9MOR0xb1HwED0/H99RJ0KsSPa5E/Iub+0Q="
+  },
+  {
+    "percorso": "assets/pacchetto-BW9Hm0zR.js",
+    "impronta": "sha256-5c8g/97lAOQZhs+XWfVEeG8ImsSsXH4YJ0Re//xCfZ4="
+  },
+  {
+    "percorso": "assets/pacchetto-BalqoYW8.js",
+    "impronta": "sha256-9nqnWrc86IAhyOKJNVqvimV84bEY2jYGFe3TFYbBxMI="
+  },
+  {
+    "percorso": "assets/pacchetto-Dn_0uvDJ.js",
+    "impronta": "sha256-/Ra53RYm1NGZ+dHIsddb35YODTviuBAdblSsbScAYko="
+  },
+  {
+    "percorso": "assets/schermate-BO6QxrdQ.js",
+    "impronta": "sha256-r7A8P+zslpfm2MST88TOYKSX2dk5NinnFTvlUo5aCxs="
+  },
+  {
+    "percorso": "assets/schermate-BOzWyUgF.js",
+    "impronta": "sha256-5wSsM3AkIoiic+bgo54nKHymGLmkfJi3QeunIuLXOVs="
+  },
+  {
+    "percorso": "assets/schermate-BW2fO79D.js",
+    "impronta": "sha256-kL2nYsJxrvSA390CQO13hSSK5pFH796IaL1XVocWfV8="
+  },
+  {
+    "percorso": "assets/schermate-CugGT3KP.js",
+    "impronta": "sha256-yCXgkziE2opAN4onx/i9+4uKp8FbWE8jNxxHdwemIJk="
   },
   {
     "percorso": "icone/LICENZA-bandiere-flag-icons.txt",
@@ -37,7 +97,7 @@ const FILE = [
   },
   {
     "percorso": "index.html",
-    "impronta": "sha256-xww9r1JiUcqSGsV+9VS53CoLEqJtSEs9oOBxTirE6UI="
+    "impronta": "sha256-3XXeL8/OBUowk9X2Bozedw12U7RlN136L9vfSBZIOMA="
   },
   {
     "percorso": "manifest.webmanifest",
