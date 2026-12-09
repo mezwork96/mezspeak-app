@@ -1,0 +1,27 @@
+Dati dei kanji: KANJIDIC2
+
+I kanji dal numero 201 in poi della sezione «Kanji» di MezSpeak (carattere, numero di tratti,
+letture, grado, frequenza e significati) derivano dal dizionario KANJIDIC2, versione 2026-342,
+di proprietà dell'Electronic Dictionary Research and Development Group (EDRDG), usato secondo
+la licenza del gruppo.
+
+  Progetto:   https://www.edrdg.org/wiki/index.php/KANJIDIC_Project
+  Licenza:    https://www.edrdg.org/edrdg/licence.html
+  CC BY-SA 4.0 (Creative Commons Attribution-ShareAlike 4.0 International):
+              https://creativecommons.org/licenses/by-sa/4.0/
+
+Modifiche rispetto all'originale: scelta e ordinamento di una parte dei kanji; al massimo tre
+letture on e tre kun mostrate, in un'altra notazione; romaji aggiunto; significati inglesi
+tradotti e abbreviati in italiano; altro formato.
+
+I dati derivati (elenco, letture e significati italiani) sono condivisi con la stessa licenza
+CC BY-SA 4.0.
+
+EDRDG non è collegato a MezSpeak e non lo approva né lo sponsorizza. I dati sono forniti senza
+garanzie: eventuali errori nelle traduzioni sono di MezSpeak.
+
+---
+
+Kanji data: derived from KANJIDIC2, the property of the Electronic Dictionary Research and
+Development Group (EDRDG), used in conformance with the Group's licence. The derived data is
+shared under CC BY-SA 4.0. EDRDG does not endorse this application.
