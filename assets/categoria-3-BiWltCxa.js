@@ -1,4 +1,4 @@
-import{t as e}from"./blocco-05-BkhuOHdU.js";import{t}from"./costruisci-Yt_-pTrN.js";var n=t(3,`
+import{t as e}from"./blocco-05-BkhuOHdU.js";import{t}from"./costruisci-C7TuFkff.js";var n=t(3,`
 歳|13|8|269|サイ セイ|とし とせ よわい|
 企|6|8|278|キ|くわだ(てる) たくら(む)|
 藤|18|8|291|トウ ドウ|ふじ|
