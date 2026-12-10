@@ -4,108 +4,132 @@
 // ATTENZIONE: lo stesso indirizzo può ospitare altre app. Qui si toccano solo le richieste
 // dentro la cartella di MezSpeak e solo le cache con il suo prefisso.
 
-const VERSIONE = "8bff3298af70"
+const VERSIONE = "13057ce45c82"
 /** @type {{ percorso: string, impronta: string }[]} */
 const FILE = [
   {
-    "percorso": "assets/AvvisoVoce-xXgvy4yu.js",
-    "impronta": "sha256-LtiwLzFqLbbfctpa1keTlvlzl4kXBlJChmPoEZNKPIw="
+    "percorso": "assets/AvvisoVoce-DKubTuuf.js",
+    "impronta": "sha256-jnYB585ME75s5sP2ZGQsKBN6U/2x4nb23ogRP1E6aKI="
   },
   {
     "percorso": "assets/Etichetta-DzZJ6nNo.js",
     "impronta": "sha256-2YMDxvYvUi3dIDhCh2fUDXzlUmgCFwPXdNWzRmtn1a4="
   },
   {
+    "percorso": "assets/RipassoItaliano-BaxCJjW8.js",
+    "impronta": "sha256-bpR+3QzqowFzbR8+IHUVSpclKMWX/zoMpgKe1gO2qFw="
+  },
+  {
     "percorso": "assets/SchedaTest-B1ql0KlQ.js",
     "impronta": "sha256-JmETsor5NG4UH/ZCC8eXXL7LwlZToSdlEeXPgL4Jv6E="
   },
   {
-    "percorso": "assets/ScopriSpagnolo-D28RavkN.js",
-    "impronta": "sha256-ASi8qP1BQ7jiWLUB5tyF8vY+6alWDU1dll3yJTKxsvA="
+    "percorso": "assets/ScopriSpagnolo-DY3fwm_V.js",
+    "impronta": "sha256-N7usRo3LsjNTVno0tZI+WidXOG0s963uSoTSJA4vnCg="
   },
   {
-    "percorso": "assets/Selettore-DFEpyBhE.js",
-    "impronta": "sha256-LnZbg83xYzLbOhmB2kQWpEH9FyAJdPEjg/7W/zxvORY="
+    "percorso": "assets/Selettore-Cwxf-N3B.js",
+    "impronta": "sha256-F9TkKBWT/x8C9CKnRNcI+UH6fox44FfVEE6cVHjj0nM="
   },
   {
     "percorso": "assets/blocco-05-BkhuOHdU.js",
     "impronta": "sha256-BzPlvgEWVHqMUV/+VbyxZYacXtTg9IkHs5Pxxzh52hg="
   },
   {
-    "percorso": "assets/categoria-2-B-_G9FW-.js",
-    "impronta": "sha256-OGyYDZClYkZEMyXdXxJpd3emRfnddoOtvR3CXwmdT3U="
+    "percorso": "assets/categoria-2-B64uibQp.js",
+    "impronta": "sha256-/BP3ZEzMzU0aFocW1/8jF5gS1Go9lchHnJsWfBDGV9E="
   },
   {
-    "percorso": "assets/categoria-3-DWpxyVJc.js",
-    "impronta": "sha256-+RGYQmz98te4/vmFvigulYJ/G5Jo7zZ8OlLMxo6Uwvs="
+    "percorso": "assets/categoria-3-M3XWmOs9.js",
+    "impronta": "sha256-Q3p33XbK5MVdEDQL7vB2L35mMPmxqp9Ov+08xWv5NWc="
   },
   {
-    "percorso": "assets/categoria-4-BcJBXqI5.js",
-    "impronta": "sha256-6RJFWRrV0XzLhPCRPggtLwCVjTEyWdiVI/V1nWTv/x0="
+    "percorso": "assets/categoria-4-D1UYRWj8.js",
+    "impronta": "sha256-zkPZOE3CshYwxSYmsuV1/bc1GLcELdQTw+m3mnC3TYs="
   },
   {
     "percorso": "assets/categorie-XLI_SRGR.js",
     "impronta": "sha256-ReB8JPxaruRMUub9/pH2d5Wf8B+sxlZIThl+70d1sAU="
   },
   {
-    "percorso": "assets/coniuga-italiano-nm0i7Twv.js",
-    "impronta": "sha256-V7q8pmssRNgGoaR7CR1qv7is06kV9tzMLq3ZjqMSBT0="
+    "percorso": "assets/coniuga-italiano-BKF46A1E.js",
+    "impronta": "sha256-jZPeAwJpnlS0mLkeWbBEtk4YfhGaI1PyvIgaOgIUPX8="
   },
   {
-    "percorso": "assets/costruisci-BjkBpyBu.js",
-    "impronta": "sha256-l1IHsdM31oVl5/3pw/wimAIzokL+o4kHaO07xKZvpoQ="
+    "percorso": "assets/costruisci-Yt_-pTrN.js",
+    "impronta": "sha256-CocQAkUpzywNQoenLVAiaXWlJlrqnHSUd5GZqxAjcQo="
   },
   {
-    "percorso": "assets/elenco-verbi-tedeschi-BX5PpCbZ.js",
-    "impronta": "sha256-MQbIR6DI6pfidxK/+uQS0JDNCf4PxJd2CdTlQHPZpqU="
+    "percorso": "assets/elenco-verbi-tedeschi-DJwkyqLa.js",
+    "impronta": "sha256-xSdrQmZi4+rXVI4VoSfOathD+oixr+iH9LqQSc+hpOM="
   },
   {
-    "percorso": "assets/index-DrZqqI2u.css",
-    "impronta": "sha256-SISDFYm3YQOQ+/dqUiQ6+en7UzvzjgRWNZC9GRvRdYU="
+    "percorso": "assets/index-T6Z3aOLV.css",
+    "impronta": "sha256-NJWcgcjXqg3r3IKdwCYUpnMiyRjUQ59WeLLLmfyJkc0="
   },
   {
-    "percorso": "assets/index-o6aHweAP.js",
-    "impronta": "sha256-0w35BpA05FHuJue9+NCSSjSSI/mCPHHfkqqqz2wB3iI="
+    "percorso": "assets/index-TPWlSxy1.js",
+    "impronta": "sha256-8g8RRHzNCt0GZXUQp7cnk7Op9fgT/hkIxpUYBvWapn4="
   },
   {
-    "percorso": "assets/inglesi-altri-DHRGhvBk.js",
-    "impronta": "sha256-YIRaDcubkXDl8aRob64Fc8qF2MDp1Gl7kCwNaQWOHoA="
+    "percorso": "assets/inglesi-nuovi-CNHck0GQ.js",
+    "impronta": "sha256-Cwvjsp8JAqF/l/5qRkavBhBsjUaGzs9qYrzZe52sOCM="
   },
   {
-    "percorso": "assets/oggi-D8E-3bRo.js",
-    "impronta": "sha256-sRWumoU+2Py7P1UppuIqH4SKdjYxTKjNC23YwSN3sT4="
+    "percorso": "assets/kanji-WTvvbb2X.js",
+    "impronta": "sha256-KadvlkcWcV6u6BPSs2TbZboBf8mJLUGDpC7JJMU8UE4="
   },
   {
-    "percorso": "assets/pacchetto-BGbVQGZ6.js",
-    "impronta": "sha256-CGwEMkB9/A6g8LFBQlZD//NwOEtPf3ArX506WTXCHoA="
+    "percorso": "assets/oggi-CvWZMm94.js",
+    "impronta": "sha256-vfpbg4J6HaypJWo2mo7M1hBBvknyASoNXf4L6tQV3r8="
   },
   {
-    "percorso": "assets/pacchetto-C8FQoIBd.js",
-    "impronta": "sha256-Q3jdAvWS5TzHGMMaP3BBn7rRRXaA2rtxv/3Ek0qgPfs="
+    "percorso": "assets/pacchetto-D6P5p5da.js",
+    "impronta": "sha256-pcI6hKlt5nZBwqyuwcuBxz+d0A2J+MfrH1n7lcf/mXw="
   },
   {
-    "percorso": "assets/pacchetto-CnI2D3Bl.js",
-    "impronta": "sha256-2XIXOtaqzAuDl6QxNi9yPikB+WW20j1DOyQyN/HAwSY="
+    "percorso": "assets/pacchetto-DDB4QjkP.js",
+    "impronta": "sha256-VjscjN+3ysOnYunpt5W6hKILFx/dvXE4T7eC3aQIQ9U="
   },
   {
-    "percorso": "assets/pacchetto-pifi3jqb.js",
-    "impronta": "sha256-wNX9XRcneCxHMVFrUb7Gx2ljXGSPYJ33rkTuR19DxJs="
+    "percorso": "assets/pacchetto-EwHIwJH_.js",
+    "impronta": "sha256-47IiGXo8DVzimMzj9m1w6QgWSLuftZF/5ygNLh22Q7U="
   },
   {
-    "percorso": "assets/schermate-2jK4Dstq.js",
-    "impronta": "sha256-npXHgPHeBoFBxY8ChFat/mgtcWC4RQrojmbl1GTueuk="
+    "percorso": "assets/pacchetto-hOa46Tio.js",
+    "impronta": "sha256-OqGRM/h2dkgY9NOAaX1+DNaSGLov3aaFP+u5E7AMja4="
   },
   {
-    "percorso": "assets/schermate-CO5OOpjj.js",
-    "impronta": "sha256-2DW7T37ylRp077tbAZqsQ1O9Juz5A4dEXMOQhFXxqS4="
+    "percorso": "assets/schermate-Bke4gckX.js",
+    "impronta": "sha256-s0OF5YYNqx7SplHg2scW+RBO6a/esTkN/9IUraCWXOk="
   },
   {
-    "percorso": "assets/schermate-CS69RmHC.js",
-    "impronta": "sha256-mf7zWAelz68TY9+XeCJMPgnpnEFrmRqm3im3g9dBVps="
+    "percorso": "assets/schermate-BmxYMQhG.js",
+    "impronta": "sha256-uYgLozWh7ldnAXIFC2z2PCduW0ZsWyEzVFhptclkRGQ="
   },
   {
-    "percorso": "assets/schermate-CdZOKRZ2.js",
-    "impronta": "sha256-z41/7nQ2Z9ghnz/J7d5ySJyHV/vm94O36euFAWi2VyU="
+    "percorso": "assets/schermate-DqANfsFl.js",
+    "impronta": "sha256-kUJL9PmgQ7LUddOYxDAB/3ps3yPmtYFIeEenG6pFsCQ="
+  },
+  {
+    "percorso": "assets/schermate-KeLA5RmT.js",
+    "impronta": "sha256-MY0AkUl7R9trMXJeEUEatWAS5rO7LZna9X8v2O1kNnY="
+  },
+  {
+    "percorso": "assets/schermate-YeFpmm7I.js",
+    "impronta": "sha256-NKC/BZt8TGFuJG0Tsw2nh2won+oQ78NHEKQhyw4nAUI="
+  },
+  {
+    "percorso": "assets/schermate-l15HYK-V.js",
+    "impronta": "sha256-ZXL9345ONGMUjU9mB843oo19ih4a/OxuQgKwjG3ww4c="
+  },
+  {
+    "percorso": "assets/verbi-aggiunti-DCRxz5rp.js",
+    "impronta": "sha256-BcYmlMA9BlXT8xuqAiSNajDfXJ51VrUJWymIX0lqQeU="
+  },
+  {
+    "percorso": "assets/verbi-altri-CZL-YvoQ.js",
+    "impronta": "sha256-0utGR7/aL+SKmnPdDS6+1UsK/WOlkHEZ3g/KF+8rKAc="
   },
   {
     "percorso": "dati/LICENZA-kanji-KANJIDIC2.txt",
@@ -133,7 +157,7 @@ const FILE = [
   },
   {
     "percorso": "index.html",
-    "impronta": "sha256-Sk5ke/3Tx+SDNkG4fj0r8B84+YduiXYsmPRaN//hzmU="
+    "impronta": "sha256-WEHk5pIUaxcVmg+XXFIYlbnMr7rLBJ9fLjz4VMpfOTU="
   },
   {
     "percorso": "manifest.webmanifest",

@@ -1,0 +1,1 @@
+import{c as e}from"./Etichetta-DzZJ6nNo.js";var t=e();function n({etichetta:e,voci:n,scelta:r,onScegli:i}){return(0,t.jsx)(`div`,{className:`selettore`,role:`group`,"aria-label":e,children:n.map(e=>(0,t.jsx)(`button`,{type:`button`,"aria-pressed":e.valore===r,onClick:()=>i(e.valore),children:e.nome},e.valore))})}export{n as t};
