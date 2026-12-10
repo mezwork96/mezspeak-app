@@ -1,0 +1,1 @@
+var e=e=>e.toLowerCase().normalize(`NFD`).replace(/[̀-ͯ]/g,``);function t(t,n){return t.flatMap(e=>e.split(/[,;/()]/)).some(t=>{let r=e(t).trim().split(/\s+/);return r.some((e,t)=>r.slice(t).join(` `).startsWith(n))})}export{t};
