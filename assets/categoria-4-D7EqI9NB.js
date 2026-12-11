@@ -1,4 +1,4 @@
-import{t as e}from"./blocco-05-BkhuOHdU.js";import{t}from"./costruisci-Bd6PHkVx.js";var n=t(4,`
+import{t as e}from"./blocco-05-BkhuOHdU.js";import{t}from"./costruisci-r56A19o6.js";var n=t(4,`
 伊|6|9|703|イ|かれ|
 智|12|9|1002|チ||
 弘|5|9|1059|コウ グ|ひろ(い)|
