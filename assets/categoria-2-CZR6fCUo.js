@@ -1,4 +1,4 @@
-import{t as e}from"./costruisci-Ck4OFhdd.js";var t=e(2,`
+import{t as e}from"./costruisci-DmK5Wtq0.js";var t=e(2,`
 同|6|2|15|ドウ|おな(じ)|
 政|9|5|17|セイ ショウ|まつりごと まん|
 自|6|2|19|ジ シ|みずか(ら) おの(ずから) おの(ずと)|
