@@ -1,0 +1,2 @@
+function e(e){let t=2166136261;for(let n=0;n<e.length;n++)t^=e.charCodeAt(n),t=Math.imul(t,16777619);return t>>>0}function t(e){let t=e;return()=>{t=t+1831565813>>>0;let e=t;return e=Math.imul(e^e>>>15,e|1),e^=e+Math.imul(e^e>>>7,e|61),((e^e>>>14)>>>0)/4294967296}}function n(n,r){let i=t(e(`${r}\n${n.join(`
+`)}`)),a=[...n];for(let e=a.length-1;e>0;e--){let t=Math.floor(i()*(e+1));[a[e],a[t]]=[a[t],a[e]]}return a}export{n as t};
