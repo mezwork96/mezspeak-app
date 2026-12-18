@@ -1,0 +1,1 @@
+import{b as e}from"./index-Cg-HNLRS.js";import{r as t}from"./Pulsante-ClFkgPlg.js";var n=t();function r({pezzi:e}){return e.map((e,t)=>e.lettura?(0,n.jsxs)(`ruby`,{children:[e.testo,(0,n.jsx)(`rp`,{children:`(`}),(0,n.jsx)(`rt`,{children:e.lettura}),(0,n.jsx)(`rp`,{children:`)`})]},t):e.testo)}var i=({testo:t})=>(0,n.jsx)(r,{pezzi:e(t)});export{i as n,r as t};
